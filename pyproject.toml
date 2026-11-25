@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdp-paperback-spine-calc"
+version = "1.0.0"
+description = "Calculate KDP paperback spine and full-cover canvas dimensions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+
+[project.scripts]
+kdp-spine-calc = "kdp_spine_calc:main"
+
+[tool.setuptools]
+py-modules = ["kdp_spine_calc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
